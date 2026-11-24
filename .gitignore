@@ -1,0 +1,9 @@
+.vs/
+.vscode/
+**/bin/
+**/obj/
+*.algo
+*.user
+*.suo
+*.log
+.DS_Store
